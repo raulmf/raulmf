@@ -1,52 +1,40 @@
 ![Raúl Martínez Fernández · Solution Architect](./harbor.svg)
 
-**Geospatial AI · Enterprise GIS · Data science** &nbsp; / &nbsp; Esri España
+**Solution Engineering Manager at Esri España · PMP®**  
+[LinkedIn](https://www.linkedin.com/in/raul-martinez-fernandez-72358239/) · [Public repositories](https://github.com/raulmf?tab=repositories&type=public)
 
-I’m a solution architect and technology consultant with over 25 years of experience connecting business needs with software engineering. At Esri España, I help teams use maps, data and AI to make decisions about ports, transport and infrastructure.
+I lead a team of 10+ senior solution engineers in technical presales at Esri España. I also lead bid management, bringing engineers and sales teams together to assess what we can deliver and prepare technical and commercial proposals.
 
-My work often starts with a practical question. Where do vessels spend the most time at anchor? Which parts of a port might need dredging? I design the data pipelines, spatial models and applications that help people investigate those questions.
+I still write code. When a client needs to connect a business application to a geographic information system (GIS), I build prototypes to test the integration before we recommend an architecture. Lately, I’ve been exploring how AI agents can use the Model Context Protocol (MCP) and APIs to query maps and work with enterprise systems.
 
-## Selected projects
+Over 25 years in software engineering, IT consulting and enterprise architecture, I’ve worked on projects across Europe, the Middle East and the Americas. My experience spans transportation, telecommunications, environmental management and land administration.
 
-### Geospatial AI and digital twins
+## Integration and analytics
 
-**[Geospatial AI in ports](https://github.com/raulmf/socinfo-geospatial-ai-ports-2026-public)**  
-How can port teams detect vessels in radar imagery and anticipate sediment buildup? My SOCINFO Madrid presentation explores both problems and shows how AI agents can query maps.
+**[Connecting enterprise data to ArcGIS](https://github.com/raulmf/arcgis-custom-data-feeds-public)**  
+These JavaScript providers let map applications query Databricks, DuckDB, Parquet and FIWARE through ArcGIS Enterprise feature services. The DuckDB example shows how to make Parquet data available to GIS users through a standard API.
 
-[View the presentation and demos in Spanish](https://raulmf.github.io/socinfo-geospatial-ai-ports-2026-public/)
+**[Tracking vessel traffic in Flensburg](https://github.com/raulmf/ais-vessel-traffic-geoanalytics-engine-public)**  
+Individual vessel position reports tell us where a ship was at one moment. In this Python notebook, I use ArcGIS GeoAnalytics Engine and Apache Spark to reconstruct daily routes and identify prolonged stops.
 
-**[A digital twin of Vigo](https://github.com/raulmf/port-digital-twin-vigo-eclipse-2026-public)**  
-A 3D model of Vigo shows how buildings and terrain affected sightlines during the 2026 solar eclipse. Explore the waterfront and compare locations just a street apart.
+## Conference talks and demos
 
-[Explore the 3D scene](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html) · [Watch the 72-second walkthrough](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.mp4)
+**[Geospatial AI in ports](https://github.com/raulmf/socinfo-geospatial-ai-ports-2026-public)** · SOCINFO Madrid, 2026  
+I showed how port teams can detect vessels in radar images, forecast sediment buildup and use AI agents to query maps.
 
-### Data engineering and analytics
+[View the slides and video demos in Spanish](https://raulmf.github.io/socinfo-geospatial-ai-ports-2026-public/)
 
-**[ArcGIS Custom Data Feeds](https://github.com/raulmf/arcgis-custom-data-feeds-public)**  
-I built JavaScript providers that expose data from Databricks, DuckDB, Parquet and FIWARE as feature services in ArcGIS Enterprise. Map applications can query these sources through a common interface.
+**[Port digital twins and the value of spatial information](https://github.com/raulmf/port-digital-twin-vigo-eclipse-2026-public)** · ATPYC, Vigo, 2026  
+How can a digital twin help port teams plan berthing and dredging? My talk connects those decisions to vessel movements, infrastructure and environmental conditions. The interactive demo uses the 2026 solar eclipse to show how buildings and terrain can change the view of the Sun from one street to the next.
 
-**[Vessel traffic in Flensburg](https://github.com/raulmf/ais-vessel-traffic-geoanalytics-engine-public)**  
-This Python notebook uses ArcGIS GeoAnalytics Engine and Apache Spark to turn vessel position reports into daily routes and identify prolonged stops.
+[Explore Vigo in 3D](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html) · [Watch the 72-second walkthrough](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.mp4)
 
-## Technical focus
+## Data science coursework
 
-| Area | Methods and tools |
-| --- | --- |
-| Solution architecture | Enterprise GIS, data integration, web services |
-| Geospatial AI | Remote sensing, vessel detection, AI agents |
-| Spatial applications | ArcGIS, digital twins, 3D visualization, JavaScript |
-| Data engineering | Python, Node.js, Apache Spark, Kafka, Cassandra |
-| Statistical learning | R, regression, classification, clustering |
-
-## Education
-
-**[Graduate Certificate in Data Science](https://github.com/raulmf/data-science-certificate-coursework-public)** · Harvard Extension School
-
-I completed four courses for a total of 16 credits. The course guides link to my assignments and projects.
+**[Professional Graduate-Level Certificate in Data Science](https://github.com/raulmf/data-science-certificate-coursework-public)**  
+Harvard Extension School · 2016–2018 · 16 credits
 
 - [Big Data Analytics](https://github.com/raulmf/data-science-certificate-coursework-public/tree/main/CSCI-E-63)
 - [Principles of Big Data Processing](https://github.com/raulmf/data-science-certificate-coursework-public/tree/main/CSCI-E-88)
 - [Elements of Data Science and Statistical Learning with R](https://github.com/raulmf/data-science-certificate-coursework-public/tree/main/CSCI-E-63C)
 - [Introduction to Quantitative Methods for Economics and Other Quantitative Fields](https://github.com/raulmf/data-science-certificate-coursework-public/tree/main/STAT-E-104)
-
-[Browse all my public repositories →](https://github.com/raulmf?tab=repositories&type=public)
