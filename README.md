@@ -1,6 +1,5 @@
-![Raúl Martínez Fernández · Solution Architect](./harbor.svg)
+![Raúl Martínez Fernández · Solution Engineering Manager @ Esri Spain  •  PMP®  •  IT Consulting  •  Enterprise Architecture  •  Agentic AI  •  Digital Twin  •  Technical Presales](./harbor.svg)
 
-**Solution Engineering Manager at Esri España · PMP®**  
 [LinkedIn](https://www.linkedin.com/in/raul-martinez-fernandez-72358239/) · [Public repositories](https://github.com/raulmf?tab=repositories&type=public)
 
 I lead a team of 10+ senior solution engineers in technical presales at Esri España. I also lead bid management, bringing engineers and sales teams together to assess what we can deliver and prepare technical and commercial proposals.
