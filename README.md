@@ -26,7 +26,7 @@ I showed how port teams can detect vessels in radar images, forecast sediment bu
 [View the slides and video demos in Spanish](https://raulmf.github.io/socinfo-geospatial-ai-ports-2026-public/)
 
 **[Port digital twins and the value of spatial information](https://github.com/raulmf/port-digital-twin-vigo-eclipse-2026-public)** · ATPYC, Vigo, 2026  
-How can a digital twin help port teams plan berthing and dredging? My talk connects those decisions to vessel movements, infrastructure and environmental conditions. The interactive demo uses the 2026 solar eclipse to show how buildings and terrain can change the view of the Sun from one street to the next.
+I use spatial digital twins to explore how the location and shape of real-world features affect decisions. In my Vigo talk, I showed how port teams can combine vessel movements, quay layouts and water depths to assess where a ship can berth. The interactive demo uses the same idea at street level. It shows how buildings and terrain changed which parts of Vigo had a clear view of the Sun during the 2026 solar eclipse.
 
 [Explore Vigo in 3D](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html) · [Watch the 72-second walkthrough](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.mp4)
 
