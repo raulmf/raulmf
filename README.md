@@ -1,4 +1,4 @@
-![Raúl Martínez Fernández · Solution Engineering Manager @ Esri Spain • Technology Consulting • Enterprise Architecture • AI & Digital Transformation • Agentic AI • Spatial Digital Twins • PMP®](./harbor.svg)
+![Raúl Martínez Fernández · Solution Engineering Manager @ Esri Spain • Technology Consulting • Enterprise Architecture • AI & Digital Transformation • Agentic AI • Spatial Digital Twins • PMP®](https://raw.githubusercontent.com/raulmf/raulmf/eb9a54682e41894ef435fba18a38dc5c371adc01/harbor.svg)
 
 [LinkedIn](https://www.linkedin.com/in/raul-martinez-fernandez-72358239/) · [Public repositories](https://github.com/raulmf?tab=repositories&type=public)
 
