@@ -15,7 +15,8 @@
 <rect width="1000" height="164" fill="url(#veil)"/>
 <rect x="36" y="24" width="4" height="116" fill="#6ce2d2"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="60" y="53" font-size="35" fill="#fafcff" font-weight="700">Raúl Martínez Fernández</text>
-<text x="61" y="85" fill="#a2e8ee" font-size="23" font-weight="bold">Solution Engineering Manager @ Esri Spain  •  PMP®</text>
-<text x="61" y="113" fill="#e1f4fa" font-size="19">IT Consulting  •  Enterprise Architecture  •  Agentic AI</text>
-<text x="61" y="139" fill="#e1f4fa" font-size="19">Digital Twin  •  Technical Presales</text></g></svg>
+<text x="60" y="46" font-size="33" fill="#fafcff" font-weight="700">Raúl Martínez Fernández</text>
+<text x="61" y="74" fill="#a2e8ee" font-size="23" font-weight="bold">Solution Engineering Manager @ Esri Spain</text>
+<text x="61" y="99" fill="#e1f4fa" font-size="19">Technology Consulting • Enterprise Architecture</text>
+<text x="61" y="122" fill="#e1f4fa" font-size="19">AI &amp; Digital Transformation • Agentic AI</text>
+<text x="61" y="145" fill="#e1f4fa" font-size="19">Spatial Digital Twins • PMP®</text></g></svg>
