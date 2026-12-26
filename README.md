@@ -19,7 +19,9 @@ If someone reports that a cleaning truck hit a parked car, municipal staff can c
 
 The public DuckDB demo illustrates the route analysis with synthetic Parquet data.
 
-A second prototype helps municipal teams spot recurring issues, residents find nearby reports and businesses check roadworks. It includes an optional BigQuery export. Both demos run offline using procedural rules, so sharing them requires no LLM tokens.
+For the second prototype, I downloaded a full year of citizen complaints and incident reports from the City of Madrid’s open data portal and loaded them into Google BigQuery as a spatial data warehouse. Municipal staff can ask questions such as “Which areas had recurring complaints?” The agent selects a query, runs it against BigQuery and maps the results.
+
+Both public demos use synthetic data and rule-based planning so they can run offline without consuming LLM tokens.
 
 ## Integration and analytics
 
