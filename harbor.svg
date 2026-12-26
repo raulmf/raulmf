@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164">
+<defs>
+<linearGradient id="sea" x2="1" y2=".3"><stop stop-color="#081d36"/><stop offset="1" stop-color="#094c68"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#90e4ff" stroke-opacity=".14" fill="none"/></pattern>
+<pattern id="blocks" width="42" height="24" patternUnits="userSpaceOnUse"><path fill="#237591" d="M2 2h24v18H2zM29 2h10v8H29zM29 12h10v8H29z"/></pattern>
+</defs>
+<rect width="1000" height="164" fill="url(#sea)"/><rect width="1000" height="164" fill="url(#grid)"/>
+<g transform="rotate(-24 785 82)">
+<path d="M450 -120H1080V24H920V-4H870V46H841V-6H812V46H782V-6H706V18H650V-30H450Z M640 240V122H704V82H744V122H888V95H915V122H1060V240Z" fill="url(#blocks)" stroke="#59bac9" stroke-width="2"/>
+<path d="M475 131L609 49H718L773 82H954L1070 14" stroke="#8bead4" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<circle cx="609" cy="49" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="609" cy="49" r="4" fill="#d2fff9"/><circle cx="718" cy="49" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="718" cy="49" r="4" fill="#d2fff9"/><circle cx="773" cy="82" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="773" cy="82" r="4" fill="#d2fff9"/><circle cx="954" cy="82" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="954" cy="82" r="4" fill="#d2fff9"/>
+<path d="M812 73H859L872 82L859 91H812Z" fill="#ffbf69"/><path d="M823 75V89M831 75V89M839 75V89M847 75V89" stroke="#965529" stroke-width="2"/>
+</g>
+<rect x="36" y="46" width="4" height="74" fill="#6ce2d2"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="60" y="77" font-size="35" fill="#fafcff" font-weight="700">Raúl Martínez Fernández</text><text x="61" y="111" fill="#a2e8ee" font-size="18" letter-spacing="3">SOLUTION ARCHITECT</text></g></svg>
