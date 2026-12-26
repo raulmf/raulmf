@@ -2,13 +2,13 @@
 
 [LinkedIn](https://www.linkedin.com/in/raul-martinez-fernandez-72358239/) · [Public repositories](https://github.com/raulmf?tab=repositories&type=public)
 
-I lead a team of 10+ senior solution engineers in technical presales at Esri España. I also lead bid management, bringing engineers and sales teams together to assess what we can deliver and prepare technical and commercial proposals.
+I am a technology consulting and solution engineering leader with more than 25 years of experience spanning enterprise architecture, software engineering, digital transformation and international project delivery.
 
-Earlier in my career, I designed enterprise systems and wrote the code to build them. Today, I use agentic AI to build demos and proofs of concept (PoCs) that help clients see how a proposed integration would work and test whether it meets their needs.
+At Esri Spain, I lead a team of senior solution engineers, helping organizations translate complex business challenges into technology strategies, enterprise architectures and actionable solutions.
 
-I also explore how AI agents can use the Model Context Protocol (MCP) and APIs to query maps and work with enterprise systems.
+Earlier in my career, I designed and built software systems directly through coding and led international technology consulting engagements across Europe, the Americas and the Middle East. Today, I combine that engineering background with agentic AI to accelerate prototyping, validate architectural decisions and demonstrate emerging technology capabilities.
 
-Over 25 years in software engineering, IT consulting and enterprise architecture, I’ve worked on projects across Europe, the Middle East and the Americas. My experience spans transportation, telecommunications, environmental management and land administration.
+My current interests include enterprise AI architecture, intelligent agents, modern data platforms and spatial digital twins, particularly how location intelligence can enhance decision-making within AI-enabled organizations.
 
 ## Agentic AI and location intelligence
 
