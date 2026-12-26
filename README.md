@@ -5,7 +5,9 @@
 
 I lead a team of 10+ senior solution engineers in technical presales at Esri España. I also lead bid management, bringing engineers and sales teams together to assess what we can deliver and prepare technical and commercial proposals.
 
-I still write code. When a client needs to connect a business application to a geographic information system (GIS), I build prototypes to test the integration before we recommend an architecture. Lately, I’ve been exploring how AI agents can use the Model Context Protocol (MCP) and APIs to query maps and work with enterprise systems.
+Earlier in my career, I designed enterprise systems and wrote the code to build them. Today, I use agentic AI to build demos and proofs of concept (PoCs) that help clients see how a proposed integration would work and test whether it meets their needs.
+
+I also explore how AI agents can use the Model Context Protocol (MCP) and APIs to query maps and work with enterprise systems.
 
 Over 25 years in software engineering, IT consulting and enterprise architecture, I’ve worked on projects across Europe, the Middle East and the Americas. My experience spans transportation, telecommunications, environmental management and land administration.
 
