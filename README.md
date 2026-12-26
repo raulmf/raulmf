@@ -15,7 +15,7 @@ Over 25 years in software engineering, IT consulting and enterprise architecture
 **[Geospatial workflows for public services](https://github.com/raulmf/agentic-ai-geospatial-workflows)**  
 I built a street-cleaning assistant to measure municipal service performance. It reconstructs vehicle routes from historical GPS records and applies a specified cleaning width to each route. It then intersects the resulting swaths with street boundaries from Madrid’s Geoportal, the municipality’s authoritative source for geospatial data, to estimate the percentage of each street’s surface cleaned.
 
-If someone reports that a cleaning truck hit a parked car, municipal staff can check whether GPS records place a truck near the reported location at the given date and time. Those records can help narrow the investigation, but they cannot establish whether a collision occurred.
+Moreover, if someone reports that a cleaning truck hit a parked car, municipal staff can check whether GPS records place a truck near the reported location at the given date and time. Those records can help narrow the investigation, but they cannot establish whether a collision occurred.
 
 The public DuckDB demo illustrates the route analysis with synthetic Parquet data.
 
