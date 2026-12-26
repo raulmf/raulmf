@@ -13,9 +13,13 @@ Over 25 years in software engineering, IT consulting and enterprise architecture
 ## Agentic AI and location intelligence
 
 **[Geospatial workflows for public services](https://github.com/raulmf/agentic-ai-geospatial-workflows)**  
-I built two prototypes to show how an assistant can select spatial tools and remember the context of a request. In the first, a dispatcher selects a vehicle, draws a corridor around its route and asks which streets intersect it. DuckDB processes synthetic Parquet tracks and calculates street distances.
+I built a street-cleaning assistant that uses GPS tracks from municipal cleaning vehicles to estimate service coverage by street. Teams can use a spatial digital twin to investigate streets with low coverage scores.
 
-The second helps municipal teams spot recurring issues, residents find nearby reports and businesses check roadworks. It includes an optional BigQuery export. Both demos run offline using procedural rules, so sharing them requires no LLM tokens.
+If someone reports that a cleaning truck hit a parked car, municipal staff can check whether GPS records place a truck near the reported location at the given date and time. Those records can help narrow the investigation, but they cannot establish whether a collision occurred.
+
+The public DuckDB demo illustrates the route analysis with synthetic Parquet data.
+
+A second prototype helps municipal teams spot recurring issues, residents find nearby reports and businesses check roadworks. It includes an optional BigQuery export. Both demos run offline using procedural rules, so sharing them requires no LLM tokens.
 
 ## Integration and analytics
 
