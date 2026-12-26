@@ -24,6 +24,11 @@ I used this AIS vessel traffic dataset in my talk at the 2024 Esri Spain User Co
 
 ## Conference talks and demos
 
+**[AI and agents in maritime and port operations](https://www.geoexperiencecenter.com/video/ia-en-el-sector-maritimo-portuario)** · Esri Spain User Conference, 2026  
+In *IA en el sector marítimo-portuario*, I explored how AI agents can use geospatial data to help port teams make operational decisions.
+
+[Watch the talk in Spanish](https://www.geoexperiencecenter.com/video/ia-en-el-sector-maritimo-portuario) · Free registration with an email address required.
+
 **[Geospatial AI in ports](https://github.com/raulmf/socinfo-geospatial-ai-ports-2026-public)** · SOCINFO Madrid, 2026  
 I showed how port teams can detect vessels in radar images, forecast sediment buildup and use AI agents to query maps.
 
