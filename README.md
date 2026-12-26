@@ -10,6 +10,13 @@ I also explore how AI agents can use the Model Context Protocol (MCP) and APIs t
 
 Over 25 years in software engineering, IT consulting and enterprise architecture, I’ve worked on projects across Europe, the Middle East and the Americas. My experience spans transportation, telecommunications, environmental management and land administration.
 
+## Location intelligence for public services
+
+**[Civic Location Agents](https://github.com/raulmf/civic-location-agents)**  
+How should a city respond when the same street generates reports month after month? I built a map assistant that helps municipal staff identify recurring issues, residents check their surroundings and businesses review roadworks near delivery points.
+
+The demo uses procedural rules to select map tools, so anyone can run it without spending LLM tokens. It includes a synthetic dataset and an optional Google BigQuery export. A future language model could interpret follow-up questions while the map tools handle distances and counts.
+
 ## Integration and analytics
 
 **[Connecting enterprise data to ArcGIS](https://github.com/raulmf/arcgis-custom-data-feeds-public)**  
