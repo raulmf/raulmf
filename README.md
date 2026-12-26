@@ -13,7 +13,9 @@ Over 25 years in software engineering, IT consulting and enterprise architecture
 ## Integration and analytics
 
 **[Connecting enterprise data to ArcGIS](https://github.com/raulmf/arcgis-custom-data-feeds-public)**  
-These JavaScript providers let map applications query Databricks, DuckDB, Parquet and FIWARE through ArcGIS Enterprise feature services. The DuckDB example shows how to make Parquet data available to GIS users through a standard API.
+These JavaScript providers let map applications query Databricks, DuckDB, Parquet and FIWARE through ArcGIS Enterprise feature services. At the 2025 Esri Spain User Conference, I demonstrated four DuckDB connectors for taxi trip data stored in Parquet.
+
+[Watch the demo from 2:50](https://www.youtube.com/watch?v=kHJsFQVx1eo&t=170s) · [Explore the four connectors](https://github.com/raulmf/arcgis-custom-data-feeds-public#duckdb-demo-at-the-2025-esri-spain-user-conference)
 
 **[Tracking vessel traffic in Flensburg](https://github.com/raulmf/ais-vessel-traffic-geoanalytics-engine-public)**  
 Individual vessel position reports tell us where a ship was at one moment. In this Python notebook, I use ArcGIS GeoAnalytics Engine and Apache Spark to reconstruct daily routes and identify prolonged stops.
