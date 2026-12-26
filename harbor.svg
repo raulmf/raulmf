@@ -11,5 +11,11 @@
 <circle cx="609" cy="49" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="609" cy="49" r="4" fill="#d2fff9"/><circle cx="718" cy="49" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="718" cy="49" r="4" fill="#d2fff9"/><circle cx="773" cy="82" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="773" cy="82" r="4" fill="#d2fff9"/><circle cx="954" cy="82" r="11" stroke="#67e4d8" fill="#6ffbdf" fill-opacity=".12"/><circle cx="954" cy="82" r="4" fill="#d2fff9"/>
 <path d="M812 73H859L872 82L859 91H812Z" fill="#ffbf69"/><path d="M823 75V89M831 75V89M839 75V89M847 75V89" stroke="#965529" stroke-width="2"/>
 </g>
-<rect x="36" y="46" width="4" height="74" fill="#6ce2d2"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="60" y="77" font-size="35" fill="#fafcff" font-weight="700">Raúl Martínez Fernández</text><text x="61" y="111" fill="#a2e8ee" font-size="18" letter-spacing="3">SOLUTION ARCHITECT</text></g></svg>
+<defs><linearGradient id="veil"><stop stop-color="#081d36" stop-opacity="0.15"/><stop offset=".43" stop-color="#092b46" stop-opacity=".94"/><stop offset=".64" stop-color="#09324d" stop-opacity=".95"/><stop offset=".80" stop-color="#09324d" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="164" fill="url(#veil)"/>
+<rect x="36" y="24" width="4" height="116" fill="#6ce2d2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="60" y="53" font-size="35" fill="#fafcff" font-weight="700">Raúl Martínez Fernández</text>
+<text x="61" y="85" fill="#a2e8ee" font-size="23" font-weight="bold">Solution Engineering Manager @ Esri Spain  •  PMP®</text>
+<text x="61" y="113" fill="#e1f4fa" font-size="19">IT Consulting  •  Enterprise Architecture  •  Agentic AI</text>
+<text x="61" y="139" fill="#e1f4fa" font-size="19">Digital Twin  •  Technical Presales</text></g></svg>
