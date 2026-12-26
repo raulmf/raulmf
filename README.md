@@ -13,9 +13,9 @@ Over 25 years in software engineering, IT consulting and enterprise architecture
 ## Agentic AI and location intelligence
 
 **[Geospatial workflows for public services](https://github.com/raulmf/agentic-ai-geospatial-workflows)**  
-I built a street-cleaning assistant to measure municipal service performance. It reconstructs vehicle routes from historical GPS records and applies a specified cleaning width to each route. It then intersects the resulting swaths with street boundaries from Madrid’s Geoportal, the municipality’s authoritative source for geospatial data, to estimate the percentage of each street’s surface cleaned.
+I built a street-cleaning assistant to measure municipal service performance. It reconstructs vehicle routes from historical GPS records and applies a specified cleaning width to each route. It then intersects the resulting swaths with street boundaries from Madrid’s Geoportal, the municipality’s authoritative source for geospatial data, to estimate the percentage of each street’s surface cleaned. The application loads GPS data into DuckDB and uses its spatial functions in SQL to analyze vehicle routes.
 
-Moreover, if someone reports that a cleaning truck hit a parked car, municipal staff can check whether GPS records place a truck near the reported location at the given date and time. Those records can help narrow the investigation, but they cannot establish whether a collision occurred. The application loads GPS data into DuckDB and uses its spatial functions in SQL to analyze vehicle routes.
+Moreover, if someone reports that a cleaning truck hit a parked car, municipal staff can check whether GPS records place a truck near the reported location at the given date and time. Those records can help narrow the investigation, but they cannot establish whether a collision occurred.
 
 For the second prototype, I downloaded a full year of citizen complaints and incident reports from the City of Madrid’s open data portal and loaded them into Google BigQuery as a spatial data warehouse. Municipal staff can ask questions such as “Which areas had recurring complaints?” The agent selects a query, runs it against BigQuery and maps the results.
 
