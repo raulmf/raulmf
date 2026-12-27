@@ -2,11 +2,11 @@
 
 [LinkedIn](https://www.linkedin.com/in/raul-martinez-fernandez-72358239/) · [Public repositories](https://github.com/raulmf?tab=repositories&type=public)
 
-I am a technology consulting and solution engineering leader with more than 25 years of experience spanning enterprise architecture, software engineering, digital transformation and international project delivery.
+I am a technology consultant and solution engineer with more than 25 years of experience spanning enterprise architecture, software engineering, digital transformation and international project delivery.
 
 At Esri Spain, I lead a team of senior solution engineers, helping organizations translate complex business challenges into technology strategies, enterprise architectures and actionable solutions.
 
-Earlier in my career, I designed and built software systems directly through coding and led international technology consulting engagements across Europe, the Americas and the Middle East. Today, I combine that engineering background with agentic AI to accelerate prototyping, validate architectural decisions and demonstrate emerging technology capabilities.
+Earlier in my career, I designed and built software systems directly through coding and led international technology consulting projects across Europe, the Americas and the Middle East. Nowadays, I combine that engineering background with agentic AI to accelerate prototyping, validate architectural decisions and demonstrate emerging technology capabilities.
 
 My current interests include agentic AI, enterprise AI architecture, multi-agent systems and modern data platforms, with a focus on automating complex workflows, integrating AI agents into enterprise systems.
 
