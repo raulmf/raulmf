@@ -23,6 +23,11 @@ Both public demos use synthetic data and rule-based planning so they can run off
 
 ## Integration and analytics
 
+**[Local RAG for HERMES railway data](https://github.com/raulmf/hermes-transport-rag)**  
+HERMES is a public mapping platform from Spain’s Ministry of Transport and Sustainable Mobility. It brings together data on roads, railways, ports and airports. I’m testing whether analysts can ask in Spanish who owns the railway segment between Olloniego and Ablaña without knowing which map layer or field to search.
+
+I built a local retrieval-augmented generation (RAG) prototype using 1,182 railway records from HERMES. Python matches station pairs directly and uses FAISS for semantic search when needed. The prototype asks a local language model running through Ollama to cite the records behind each answer so analysts can check the result.
+
 **[Connecting enterprise data to ArcGIS](https://github.com/raulmf/arcgis-custom-data-feeds-public)**  
 These JavaScript providers let map applications query Databricks, DuckDB, Parquet and FIWARE through ArcGIS Enterprise feature services. At the 2025 Esri Spain User Conference, I demonstrated four DuckDB connectors for taxi trip data stored in Parquet.
 
