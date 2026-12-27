@@ -6,9 +6,9 @@ I am a technology consultant and solution engineer with more than 25 years of ex
 
 At Esri Spain, I lead a team of senior solution engineers, helping organizations translate complex business challenges into technology strategies, enterprise architectures and actionable solutions.
 
-Earlier in my career, I designed and built software systems directly through coding and led international technology consulting projects across Europe, the Americas and the Middle East. Nowadays, I combine that engineering background with agentic AI to accelerate prototyping, validate architectural decisions and demonstrate emerging technology capabilities.
+Earlier in my career, I combined hands-on software development with leading international technology consulting projects across Europe, the Americas and the Middle East. Today, I leverage that engineering background and agentic AI to accelerate prototyping, validate architectural decisions and demonstrate the potential of emerging technologies.
 
-My current interests include agentic AI, enterprise AI architecture, multi-agent systems and modern data platforms, with a focus on automating complex workflows, integrating AI agents into enterprise systems.
+My current interests include agentic AI, enterprise AI architecture, multi-agent systems and modern data platforms, with a focus on automating complex workflows and integrating AI agents into enterprise systems.
 
 ## Agentic AI and location intelligence
 
