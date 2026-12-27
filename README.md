@@ -10,9 +10,9 @@ Earlier in my career, I combined hands-on software development with leading inte
 
 My current interests include agentic AI, enterprise AI architecture, multi-agent systems and modern data platforms, with a focus on automating complex workflows and integrating AI agents into enterprise systems.
 
-## Agentic AI and location intelligence
+## Applied AI and Location Intelligence
 
-**[Geospatial workflows for public services](https://github.com/raulmf/agentic-ai-geospatial-workflows)**  
+**[Agentic AI for Geospatial Workflows](https://github.com/raulmf/agentic-ai-geospatial-workflows)**  
 I built a street-cleaning assistant to measure municipal service performance. It reconstructs vehicle routes from historical GPS records and applies a specified cleaning width to each route. It then intersects the resulting swaths with street boundaries from Madrid’s Geoportal, the municipality’s authoritative source for geospatial data, to estimate the percentage of each street’s surface cleaned. The application loads GPS data into DuckDB and uses its spatial functions in SQL to analyze vehicle routes.
 
 Moreover, if someone reports that a cleaning truck hit a parked car, municipal staff can check whether GPS records place a truck near the reported location at the given date and time. Those records can help narrow the investigation, but they cannot establish whether a collision occurred.
@@ -21,12 +21,12 @@ For the second prototype, I downloaded a full year of citizen complaints and inc
 
 Both public demos use synthetic data and rule-based planning so they can run offline without consuming LLM tokens.
 
-## Integration and analytics
-
-**[Local RAG for HERMES railway data](https://github.com/raulmf/hermes-transport-rag)**  
+**[HERMES — Retrieval-Augmented Generation (RAG)](https://github.com/raulmf/hermes-transport-rag)**  
 HERMES is a public mapping platform from Spain’s Ministry of Transport and Sustainable Mobility. It brings together data on roads, railways, ports and airports. I’m testing whether analysts can ask in Spanish who owns the railway segment between Olloniego and Ablaña without knowing which map layer or field to search.
 
 I built a local retrieval-augmented generation (RAG) prototype using 1,182 railway records from HERMES. Python matches station pairs directly and uses FAISS for semantic search when needed. The prototype asks a local language model running through Ollama to cite the records behind each answer so analysts can check the result.
+
+## Integration and Analytics
 
 **[Connecting enterprise data to ArcGIS](https://github.com/raulmf/arcgis-custom-data-feeds-public)**  
 These JavaScript providers let map applications query Databricks, DuckDB, Parquet and FIWARE through ArcGIS Enterprise feature services. At the 2025 Esri Spain User Conference, I demonstrated four DuckDB connectors for taxi trip data stored in Parquet.
@@ -38,7 +38,7 @@ I used this AIS vessel traffic dataset in my talk at the 2023 Esri Spain User Co
 
 [Watch the talk from 2:10](https://www.youtube.com/watch?v=F03pu7ii2xA&t=130s)
 
-## Conference talks and demos
+## Conference Talks and Demos
 
 **[AI and agents in maritime and port operations](https://www.geoexperiencecenter.com/video/ia-en-el-sector-maritimo-portuario)** · Esri Spain User Conference, 2026  
 In *IA en el sector marítimo-portuario*, I explored how AI agents can use geospatial data to help port teams make operational decisions.
@@ -55,7 +55,7 @@ I use spatial digital twins to explore how the location and shape of real-world 
 
 [Explore Vigo in 3D](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html) · [Watch the 72-second walkthrough](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.mp4)
 
-## Data science coursework
+## Data Science Coursework
 
 **[Professional Graduate-Level Certificate in Data Science](https://github.com/raulmf/data-science-certificate-coursework-public)**  
 Harvard Extension School · 2016–2018 · 16 credits
