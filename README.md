@@ -8,7 +8,7 @@ At Esri Spain, I lead a team of senior solution engineers, helping organizations
 
 Earlier in my career, I designed and built software systems directly through coding and led international technology consulting engagements across Europe, the Americas and the Middle East. Today, I combine that engineering background with agentic AI to accelerate prototyping, validate architectural decisions and demonstrate emerging technology capabilities.
 
-My current interests include enterprise AI architecture, intelligent agents, modern data platforms and spatial digital twins, particularly how location intelligence can enhance decision-making within AI-enabled organizations.
+My current interests include agentic AI, enterprise AI architecture, multi-agent systems and modern data platforms, with a focus on automating complex workflows, integrating AI agents into enterprise systems and improving business decision-making.
 
 ## Agentic AI and location intelligence
 
