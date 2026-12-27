@@ -29,7 +29,7 @@ These JavaScript providers let map applications query Databricks, DuckDB, Parque
 [Watch the demo from 2:50](https://www.youtube.com/watch?v=kHJsFQVx1eo&t=170s) · [Explore the four connectors](https://github.com/raulmf/arcgis-custom-data-feeds-public#duckdb-demo-at-the-2025-esri-spain-user-conference)
 
 **[Tracking vessel traffic in Flensburg](https://github.com/raulmf/ais-vessel-traffic-geoanalytics-engine-public)**  
-I used this AIS vessel traffic dataset in my talk at the 2024 Esri Spain User Conference. The Python notebook shows how to reconstruct daily routes and identify prolonged stops with ArcGIS GeoAnalytics Engine and Apache Spark.
+I used this AIS vessel traffic dataset in my talk at the 2023 Esri Spain User Conference. The Python notebook shows how to reconstruct daily routes and identify prolonged stops with ArcGIS GeoAnalytics Engine and Apache Spark.
 
 [Watch the talk from 2:10](https://www.youtube.com/watch?v=F03pu7ii2xA&t=130s)
 
